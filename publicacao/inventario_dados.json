@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-01T00:07:09+0000",
+  "gerado_em": "2026-12-08T00:35:30+0000",
   "ambiente": "publicacao",
   "estudo": "estudo_2026-10-19_resposta1_5",
   "atualizacao": "sinan_20261109T213229",
@@ -16,8 +16,8 @@
     },
     {
       "arquivo": "data/atualizacao_status.json",
-      "sha256": "c57301faf2f41322b0987ef27dbc321c8f0c3577c6e45c8ab6b1060e05be5dda",
-      "bytes": 292
+      "sha256": "8d22227468f8285c4825c1807e7ff6e1109af8fdf6c0dcb579516d68eb3adbfa",
+      "bytes": 315
     },
     {
       "arquivo": "data/atualizacoes/sinan_20261109T213229/dados.rds",
