@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-15T08:43:34+0000",
+  "gerado_em": "2026-12-21T20:18:05+0000",
   "ambiente": "publicacao",
   "estudo": "estudo_2026-10-19_resposta1_5",
   "atualizacao": "sinan_20261109T213229",
@@ -16,7 +16,7 @@
     },
     {
       "arquivo": "data/atualizacao_status.json",
-      "sha256": "676585ad5bba7ea9e8a52d442aeb38f566ec6cabce103972fbab3ceec4a54bc9",
+      "sha256": "3daab31edc77c5772cfd470eff72fa39932b8c14a7bb6bb9eb8c8bc2e5a998a4",
       "bytes": 315
     },
     {
