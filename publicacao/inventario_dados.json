@@ -1,8 +1,8 @@
 {
-  "gerado_em": "2026-12-21T20:18:05+0000",
+  "gerado_em": "2026-12-28T21:38:36+0000",
   "ambiente": "publicacao",
   "estudo": "estudo_2026-10-19_resposta1_5",
-  "atualizacao": "sinan_20261109T213229",
+  "atualizacao": "sinan_20261228T213739",
   "arquivos": [
     {
       "arquivo": "data/agendamento.json",
@@ -11,22 +11,22 @@
     },
     {
       "arquivo": "data/atualizacao_atual.json",
-      "sha256": "5f510f555b9c7cde50a3e7615355ffd31863c7b8880faddc8af65e0de3104bcc",
+      "sha256": "ae63fea76003680612cacf62074c7fe599f41cadb8aad37ce86c2511cf69b608",
       "bytes": 309
     },
     {
       "arquivo": "data/atualizacao_status.json",
-      "sha256": "3daab31edc77c5772cfd470eff72fa39932b8c14a7bb6bb9eb8c8bc2e5a998a4",
-      "bytes": 315
+      "sha256": "c25cd3549bdb2ffff9b117c74186fe4f9c39dd61117ad8087fba5c45003f9b6a",
+      "bytes": 321
     },
     {
-      "arquivo": "data/atualizacoes/sinan_20261109T213229/dados.rds",
-      "sha256": "cf4afdc116241996af43b2df22e8666b0a2df857293e3da1585ee5799a7909e8",
-      "bytes": 691096
+      "arquivo": "data/atualizacoes/sinan_20261228T213739/dados.rds",
+      "sha256": "5695317b6c51b69300140d57c0e98edb181072142a5772116f04e2331c19532b",
+      "bytes": 692232
     },
     {
       "arquivo": "data/catalogo_sinan.json",
-      "sha256": "1358c3137822b32a34238725f78d73cb386a00377858f460face02521d99e8e0",
+      "sha256": "0f85c52010be595d72dec191f6419b4a3e03d31a1ab2a257baf4d27f895a532e",
       "bytes": 4882
     },
     {

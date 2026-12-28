@@ -104,18 +104,18 @@
       "arquivo": "IEXOBR25.dbc",
       "remoto": "/dissemin/publicos/SINAN/DADOS/PRELIM/IEXOBR25.dbc",
       "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SINAN/DADOS/PRELIM/IEXOBR25.dbc",
-      "tamanho": 23969114,
-      "modificado": "20261029134600",
-      "sha256": "6f0707c5ed72c1797b2ed262ea9a49992f16271b41660104a26d5d5d339c7cc0"
+      "tamanho": 23925593,
+      "modificado": "20261130183200",
+      "sha256": "90083fb60e01d6243e9c6a9e6b451b3800dd3d081d3372a52a3c5bb53c2c54d0"
     },
     {
       "ano": 2026,
       "arquivo": "IEXOBR26.dbc",
       "remoto": "/dissemin/publicos/SINAN/DADOS/PRELIM/IEXOBR26.dbc",
       "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SINAN/DADOS/PRELIM/IEXOBR26.dbc",
-      "tamanho": 19640080,
-      "modificado": "20261029134500",
-      "sha256": "a3d889be30ccdfe3ae026ac6b5b53f6d416cd97310a13dab41864b85df947ef5"
+      "tamanho": 21179976,
+      "modificado": "20261130183200",
+      "sha256": "7f3da2a36f3e92f512e2d97f5a48501c24b0c72ed1cbb335bd8c83986d5ccff2"
     }
   ]
 }

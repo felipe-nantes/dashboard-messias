@@ -1,8 +1,8 @@
 {
-  "ultima_tentativa": "2026-12-21T20:17:02+00:00",
-  "estado": "falha",
-  "mensagem": "A última consulta não foi concluída. A versão válida anterior foi preservada.",
-  "ultima_consulta": "2026-12-21T20:18:04+00:00",
-  "ultima_atualizacao": "2026-11-09T21:33:24+00:00",
-  "versao": "sinan_20261109T213229"
+  "ultima_tentativa": "2026-12-28T21:32:13+00:00",
+  "estado": "atualizado",
+  "mensagem": "Nova versão validada e disponível no painel. A versão acadêmica foi preservada.",
+  "ultima_consulta": "2026-12-28T21:38:34+00:00",
+  "ultima_atualizacao": "2026-12-28T21:38:34+00:00",
+  "versao": "sinan_20261228T213739"
 }
